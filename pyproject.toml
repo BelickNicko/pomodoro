@@ -1,0 +1,17 @@
+[project]
+name = "fastapi"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "IlinNR",email = "ilinnr@suek.ru"}
+]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "redis (>=6.4.0,<7.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
